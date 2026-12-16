@@ -7,7 +7,7 @@
   <a href="https://github.com/Dokohane/Dokohane-Downloader/releases/download/v2.0.4/Dokohane-Downloader-2.0.4-Setup.exe"><img alt="Download Windows x64 installer" src="https://img.shields.io/badge/Windows_x64-Download_Setup-FFB466?style=for-the-badge&labelColor=35231F"></a>
   <a href="https://github.com/Dokohane/Dokohane-Downloader/releases/download/v2.0.4/Dokohane-Downloader-2.0.4-Portable.zip"><img alt="Download portable ZIP" src="https://img.shields.io/badge/Portable-Download_ZIP-8CDEBC?style=for-the-badge&labelColor=23332F"></a>
 </p>
-<p align="center"><a href="https://github.com/Dokohane/Dokohane-Downloader/releases/tag/v2.0.4">2.0.4 Public Beta</a> · <a href="https://github.com/Dokohane/Dokohane-Downloader/releases/download/v2.0.4/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="COMPATIBILITY.md">Site compatibility</a> · <a href="https://github.com/Dokohane/Dokohane-Downloader/issues">Report an issue</a></p>
+<p align="center"><a href="https://github.com/Dokohane/Dokohane-Downloader/releases/tag/v2.0.4">2.0.4 Public Beta</a> · <a href="https://github.com/Dokohane/Dokohane-Downloader/releases/download/v2.0.4/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="COMPATIBILITY.md">Site compatibility</a> · <a href="https://github.com/Dokohane/Dokohane-Downloader/issues">Report an issue</a> · <a href="https://discord.gg/RbEKqVydrF">Discord support</a></p>
 
 ## Get started
 
@@ -81,6 +81,12 @@ Public links start without cookies. Optional cookie files are sensitive account 
 Portable mode keeps a private `Data` folder next to the executable. Setup uses your Windows local application data. Share the original release files only. Keep working folders, logs, history, private links and cookies out of public issues.
 
 ## Feedback and support
+
+**Need help or want to share feedback?** [Join The Dokohane Inn on Discord](https://discord.gg/RbEKqVydrF). Once you have access as a **Traveler**, open [🐛 support-and-feedback](https://discord.com/channels/1576447234764054588/1582690635130077204) under **The Keeper’s Workshop**. You can ask questions, report bugs, suggest features, request a website or share artwork. Choose a tag and start one post per topic.
+
+For website requests, include a public example link. For troubleshooting, leave cookies, personal paths and private links out of screenshots and logs.
+
+**Prefer GitHub?**
 
 [Report a bug](https://github.com/Dokohane/Dokohane-Downloader/issues/new?template=bug_report.md) with your app version, Windows version, selected format and steps to reproduce. Remove private details from any screenshots or log excerpts.
 
