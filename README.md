@@ -86,6 +86,8 @@ Portable mode keeps a private `Data` folder next to the executable. Setup uses y
 
 **A note on the artwork.** I’m not a graphic designer, so I used AI to create the illustrations you see in the app and on this page. If you’re an artist and feel like volunteering your own take on the raccoon or the scenery, I’d love to see it! [Send it to me on Discord](https://discord.gg/RbEKqVydrF).
 
+**Dokohane Downloader is free.** I put a lot of time and some of my own money into building it. If you enjoy using it and want to support my work, you can buy me a coffee using the button below. It’s entirely optional, and I appreciate it! ☕
+
 <p align="center">
 <a href="https://discord.gg/RbEKqVydrF"><img alt="Join the Discord community" src="https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 <a href="https://buymeacoffee.com/dokohane"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=161616"></a>
