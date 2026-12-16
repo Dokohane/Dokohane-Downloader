@@ -58,6 +58,8 @@ The season reader supports Anime-Sama season pages with the Ansembed player. It 
 
 Results vary by link, region, account and site changes. Only save media you have permission to download. The app does not include a VPN or remove access restrictions.
 
+**Missing a site?** [Request support for it](https://github.com/Dokohane/Dokohane-Downloader/issues/new?template=feature_request.md) with the site name and a public example link. I’ll take a look and see what I can add. **The downloader can’t bypass paywalls.**
+
 ## Common questions
 
 **How do updates work?**  
@@ -81,6 +83,8 @@ Portable mode keeps a private `Data` folder next to the executable. Setup uses y
 ## Feedback and support
 
 [Report a bug](https://github.com/Dokohane/Dokohane-Downloader/issues/new?template=bug_report.md) with your app version, Windows version, selected format and steps to reproduce. Remove private details from any screenshots or log excerpts.
+
+**A note on the artwork.** I’m not a graphic designer, so I used AI to create the illustrations you see in the app and on this page. If you’re an artist and feel like volunteering your own take on the raccoon or the scenery, I’d love to see it! [Send it to me on Discord](https://discord.gg/RbEKqVydrF).
 
 <p align="center">
 <a href="https://discord.gg/RbEKqVydrF"><img alt="Join the Discord community" src="https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
